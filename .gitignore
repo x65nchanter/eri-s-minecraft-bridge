@@ -1,0 +1,33 @@
+# === Зависимости Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# === Кэш Puppeteer / Браузеров ===
+.local-chromium/
+.cache/
+/root/.cache/puppeteer/
+
+# === Сборка и временные файлы TypeScript ===
+dist/
+build/
+*.tsbuildinfo
+
+# === Логи процессов и отладка ===
+logs/
+*.log
+supervisor*.log
+caddy*.log
+
+# === Конфиденциальные данные и окружение ===
+.env
+.env.local
+.env.*.local
+.ssh/
+authorized_keys
+
+# === Специфичные файлы систем (Windows / Mac) ===
+.DS_Store
+Thumbs.db
